@@ -1,0 +1,103 @@
+/* Global Background */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* App Container */
+.App {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  color: white;
+  width: 360px;
+}
+
+/* Heading */
+.App h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Glass-Like Input Field with Reddish Tint */
+input {
+  padding: 12px 18px;
+  font-size: 18px;
+  width: 220px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 25px;
+  background: rgba(255, 100, 100, 0.15);
+  color: white;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(255, 75, 43, 0.4);
+}
+
+/* Placeholder Style (optional) */
+input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Timer Display */
+.timer-number {
+  font-size: 50px;
+  font-weight: 800;
+  color: #ffea00;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+/* Reddish Gradient Buttons - Visible & Vibrant */
+button {
+  margin: 10px 8px;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  border: 2px solid white; /* white border for visibility */
+  border-radius: 30px;
+  background: linear-gradient(to right, #ff4b2b, #ff416c);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: pulse 2s infinite;
+  box-shadow: 0 4px 20px rgba(255, 75, 43, 0.6);
+  position: relative;
+  z-index: 1;
+}
+
+/* Add glowing effect inside */
+button::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 30px;
+  background: inherit;
+  z-index: -1;
+  filter: blur(8px);
+  opacity: 0.6;
+}
+
+/* Button Hover Effect */
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+}
+
+
+/* Pulse Animation */
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 65, 108, 0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(255, 65, 108, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 65, 108, 0); }
+}
